@@ -1,0 +1,6 @@
+{
+  "name": "SONAR - New Tehare Jewellers",
+  "description": "Simple, modern AI-powered jewellery shop operating system & customer storefront for New Tehare Jewellers. Multi-category inventory, POS billing, Karigar work, and Book Online Collect From Store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
